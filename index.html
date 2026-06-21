@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café Essallam — Sidi Slimane</title>
+<meta name="description" content="Café Essallam, Sidi Slimane. Fresh msmen, warm welcome, fast service. Open 24 hours.">
+<link rel="canonical" href="https://www.essallam.com/">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Café Essallam — Sidi Slimane">
+<meta property="og:description" content="Fresh msmen, warm welcome, fast service. Open 24 hours in Sidi Slimane.">
+<meta property="og:url" content="https://www.essallam.com/">
+<meta property="og:site_name" content="Café Essallam">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Café Essallam — Sidi Slimane">
+<meta name="twitter:description" content="Fresh msmen, warm welcome, fast service. Open 24 hours in Sidi Slimane.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Jost:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --espresso:#1c1410;
+  --espresso-2:#241a13;
+  --cream:#f3e9d8;
+  --ivory:#faf4e8;
+  --brass:#c9963c;
+  --brass-light:#e3bd72;
+  --paprika:#b6502f;
+  --mint:#6e8b5a;
+  --line: rgba(201,150,60,0.28);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--espresso);
+  color:var(--ivory);
+  font-family:'Jost',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+}
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+.eyebrow{
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:var(--brass-light);
+}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.05;}
+:focus-visible{outline:2px solid var(--brass-light);outline-offset:3px;}
+
+/* ===== Texture ===== */
+.zellij-bg{
+  position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.05;
+  background-image:
+    repeating-linear-gradient(45deg, var(--brass) 0, var(--brass) 1px, transparent 1px, transparent 38px),
+    repeating-linear-gradient(-45deg, var(--brass) 0, var(--brass) 1px, transparent 1px, transparent 38px);
+}
+
+/* ===== Nav ===== */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:22px 28px;
+  background:linear-gradient(to bottom, rgba(28,20,16,0.92), rgba(28,20,16,0));
+  backdrop-filter:blur(2px);
+}
+.brand{
+  font-family:'Fraunces',serif;font-weight:600;font-size:21px;letter-spacing:0.01em;color:var(--ivory);
+  display:flex;align-items:center;gap:10px;
+}
+.brand .mark{
+  width:34px;height:34px;border:1px solid var(--brass);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Fraunces',serif;font-size:15px;color:var(--brass-light);
+}
+nav.links{display:flex;gap:34px;font-size:14px;letter-spacing:0.03em;}
+nav.links a{opacity:0.82;transition:opacity .2s;}
+nav.links a:hover{opacity:1;color:var(--brass-light);}
+.nav-call{
+  font-family:'JetBrains Mono',monospace;font-size:13px;
+  border:1px solid var(--line);padding:9px 16px;border-radius:30px;
+  display:flex;align-items:center;gap:8px;white-space:nowrap;
+}
+.nav-call:hover{border-color:var(--brass);}
+@media (max-width:880px){ nav.links{display:none;} }
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+  padding:140px 0 90px;
+  background:
+    radial-gradient(ellipse 70% 50% at 80% 0%, rgba(201,150,60,0.16), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 10% 100%, rgba(110,139,90,0.13), transparent 60%),
+    var(--espresso);
+  overflow:hidden;
+}
+.steam{
+  position:absolute; right:9%; top:18%; width:2px; height:260px;
+  background:linear-gradient(to top, transparent, var(--brass-light) 30%, transparent 90%);
+  opacity:0.35; filter:blur(1px);
+  animation:rise 7s ease-in-out infinite;
+}
+.steam.s2{right:13%; top:22%; animation-delay:1.4s; height:200px;}
+.steam.s3{right:6%; top:30%; animation-delay:2.8s; height:180px;}
+@keyframes rise{
+  0%{transform:translateY(0) scaleY(1); opacity:0;}
+  20%{opacity:0.35;}
+  100%{transform:translateY(-90px) scaleY(1.3); opacity:0;}
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr 0.9fr;gap:50px;align-items:center;}
+@media (max-width:920px){.hero-grid{grid-template-columns:1fr;}}
+.hero h1{
+  font-size:clamp(46px, 7vw, 84px);
+  margin:18px 0 26px;
+  color:var(--ivory);
+}
+.hero h1 em{
+  font-style:italic;font-weight:500;color:var(--brass-light);
+}
+.hero p.lede{
+  font-size:18px;line-height:1.7;max-width:480px;color:rgba(250,244,232,0.78);margin-bottom:36px;
+}
+.cta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
+.btn{
+  font-family:'Jost',sans-serif;font-size:14px;letter-spacing:0.04em;
+  padding:16px 30px;border-radius:2px;display:inline-flex;align-items:center;gap:10px;
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+}
+.btn-primary{
+  background:var(--brass);color:var(--espresso);font-weight:500;
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(201,150,60,0.55);}
+.btn-ghost{
+  border:1px solid var(--line);color:var(--ivory);
+}
+.btn-ghost:hover{border-color:var(--brass);transform:translateY(-2px);}
+
+/* stamp medallion */
+.medallion{
+  width:148px;height:148px;border-radius:50%;
+  border:1px solid var(--brass);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;
+  animation:spin 26s linear infinite;
+  flex-shrink:0;
+}
+@keyframes spin{to{transform:rotate(360deg);}}
+.medallion svg{position:absolute;inset:0;width:100%;height:100%;}
+.medallion .center{
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;color:var(--brass-light);
+  text-align:center;animation:spin 26s linear infinite reverse;
+}
+.hero-side{display:flex;flex-direction:column;align-items:flex-start;gap:28px;}
+.rating-card{
+  border:1px solid var(--line);padding:26px 28px;border-radius:4px;
+  background:rgba(255,255,255,0.015);
+  width:100%;
+}
+.rating-top{display:flex;align-items:baseline;gap:10px;margin-bottom:6px;}
+.rating-top .num{font-family:'Fraunces',serif;font-size:40px;color:var(--brass-light);}
+.stars{color:var(--brass-light);letter-spacing:2px;font-size:15px;}
+.rating-sub{font-size:13px;color:rgba(250,244,232,0.6);margin-top:6px;}
+.rating-bars{margin-top:18px;display:flex;flex-direction:column;gap:8px;}
+.rbar-row{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:rgba(250,244,232,0.55);}
+.rbar-track{flex:1;height:3px;background:rgba(255,255,255,0.08);position:relative;border-radius:3px;overflow:hidden;}
+.rbar-fill{height:100%;background:var(--brass);border-radius:3px;}
+
+/* ===== Section shared ===== */
+section{position:relative;z-index:1;padding:110px 0;}
+.section-head{max-width:640px;margin-bottom:60px;}
+.section-head h2{font-size:clamp(32px,4vw,48px);margin-top:14px;}
+.divider{height:1px;background:linear-gradient(to right, var(--line), transparent);margin:0;}
+
+/* ===== Reviews ===== */
+.reviews{background:var(--espresso-2);}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+@media (max-width:880px){.review-grid{grid-template-columns:1fr;}}
+.review-card{background:var(--espresso-2);padding:38px 34px;display:flex;flex-direction:column;gap:18px;}
+.review-card .quote-mark{font-family:'Fraunces',serif;font-size:50px;color:var(--brass);line-height:0.5;opacity:0.6;}
+.review-card p{font-size:15.5px;line-height:1.75;color:rgba(250,244,232,0.85);font-style:italic;}
+.review-card .who{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+  padding-top:16px;border-top:1px solid var(--line);
+  font-family:'JetBrains Mono',monospace;font-size:11.5px;color:rgba(250,244,232,0.55);
+}
+.review-card .who .stars{font-size:12px;}
+
+/* ===== Highlights / why ===== */
+.highlights{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:50px;}
+@media (max-width:880px){.highlights{grid-template-columns:repeat(2,1fr);}}
+.hl-item{background:var(--espresso);padding:34px 28px;}
+.hl-item .num{font-family:'Fraunces',serif;font-style:italic;color:var(--brass-light);font-size:22px;}
+.hl-item h3{font-size:20px;margin:14px 0 10px;font-weight:500;}
+.hl-item p{font-size:14px;color:rgba(250,244,232,0.62);line-height:1.6;}
+
+/* ===== Menu ===== */
+.menu-section{background:var(--espresso-2);}
+.menu-cols{display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+@media (max-width:780px){.menu-cols{grid-template-columns:1fr;}}
+.menu-cat-title{
+  display:flex;align-items:center;gap:14px;margin-bottom:26px;
+}
+.menu-cat-title h3{font-size:24px;font-weight:500;color:var(--brass-light);}
+.menu-cat-title::after{content:"";flex:1;height:1px;background:var(--line);}
+.menu-row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:18px;
+  padding:16px 0;border-bottom:1px dotted rgba(201,150,60,0.22);
+}
+.menu-row:last-child{border-bottom:none;}
+.menu-row .mname{font-size:16.5px;color:var(--ivory);}
+.menu-row .mdesc{display:block;font-size:12.5px;color:rgba(250,244,232,0.5);margin-top:4px;font-family:'Jost',sans-serif;}
+.menu-row .mprice{font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--brass-light);white-space:nowrap;}
+.menu-cat-block{margin-bottom:48px;}
+.menu-note{
+  margin-top:50px;padding:22px 26px;border:1px solid var(--line);font-size:13.5px;
+  color:rgba(250,244,232,0.6);font-family:'JetBrains Mono',monospace;line-height:1.7;
+}
+
+/* ===== Gallery strip ===== */
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;}
+.strip div{aspect-ratio:3/4;background:linear-gradient(160deg, #2a1f16, #1c1410);position:relative;overflow:hidden;}
+.strip div::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(135deg, rgba(201,150,60,0.06) 0 2px, transparent 2px 18px);
+}
+@media (max-width:780px){.strip{grid-template-columns:repeat(2,1fr);}}
+
+/* ===== Visit / location ===== */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;}
+@media (max-width:880px){.visit{grid-template-columns:1fr;gap:40px;}}
+.info-row{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);}
+.info-row .ic{
+  font-family:'Fraunces',serif;font-style:italic;color:var(--brass-light);font-size:14px;
+  width:30px;flex-shrink:0;
+}
+.info-row h4{font-size:16px;font-weight:500;margin-bottom:6px;}
+.info-row p,.info-row a{font-size:14px;color:rgba(250,244,232,0.65);line-height:1.6;}
+.info-row a:hover{color:var(--brass-light);}
+.open-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.06em;
+  color:var(--mint);border:1px solid rgba(110,139,90,0.4);padding:8px 14px;border-radius:30px;margin-top:6px;
+}
+.open-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(110,139,90,0.6);animation:pulse 2s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(110,139,90,0.5);}70%{box-shadow:0 0 0 8px rgba(110,139,90,0);}100%{box-shadow:0 0 0 0 rgba(110,139,90,0);}}
+
+.map-frame{
+  border:1px solid var(--line);height:100%;min-height:380px;position:relative;overflow:hidden;
+}
+.map-frame iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(0.4) sepia(0.15) contrast(1.05);}
+
+/* ===== Footer CTA ===== */
+.cta-band{
+  background:linear-gradient(120deg, #221913, #1c1410 60%);
+  text-align:center;padding:120px 0;position:relative;
+}
+.cta-band h2{font-size:clamp(34px,5.5vw,58px);max-width:760px;margin:18px auto 36px;}
+.cta-band .cta-row{justify-content:center;}
+
+footer{
+  border-top:1px solid var(--line);padding:46px 0;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;
+}
+footer .fbrand{font-family:'Fraunces',serif;font-size:17px;}
+footer .fmeta{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:rgba(250,244,232,0.45);text-align:right;}
+@media (max-width:600px){footer{flex-direction:column;text-align:center;}footer .fmeta{text-align:center;}}
+</style>
+</head>
+<body>
+
+<div class="zellij-bg"></div>
+
+<header>
+  <div class="brand"><span class="mark">CE</span> Café Essallam <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:400;color:var(--brass-light);opacity:0.75;margin-left:2px;">essallam.com</span></div>
+  <nav class="links">
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Visit</a>
+  </nav>
+  <a class="nav-call" href="tel:+212669098548">☎ 06 69 09 85 48</a>
+</header>
+
+<section class="hero">
+  <div class="steam"></div>
+  <div class="steam s2"></div>
+  <div class="steam s3"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Sidi Slimane — Open 24 Hours</div>
+      <h1>The morning starts <em>right</em> here.</h1>
+      <p class="lede">Fresh msmen off the griddle, eggs cooked to order, and mint tea poured the way it should be. Café Essallam is the address people in Sidi Slimane name first — fast, warm, and consistent, day or night.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+212669098548">Call to reserve a table</a>
+        <a class="btn btn-ghost" href="#menu">View the menu</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="medallion">
+        <svg viewBox="0 0 148 148"><circle cx="74" cy="74" r="68" fill="none" stroke="rgba(201,150,60,0.35)" stroke-width="1" stroke-dasharray="2 6"/></svg>
+        <div class="center">OPEN<br>24 HOURS<br>★ SIDI SLIMANE</div>
+      </div>
+      <div class="rating-card">
+        <div class="rating-top"><span class="num">5.0</span><span class="stars">★★★★★</span></div>
+        <div class="rating-sub">Food · Service · Atmosphere — all rated 5/5 by guests</div>
+        <div class="rating-bars">
+          <div class="rbar-row"><span>FOOD</span><div class="rbar-track"><div class="rbar-fill" style="width:100%"></div></div><span>5.0</span></div>
+          <div class="rbar-row"><span>SERVICE</span><div class="rbar-track"><div class="rbar-fill" style="width:100%"></div></div><span>5.0</span></div>
+          <div class="rbar-row"><span>AMBIANCE</span><div class="rbar-track"><div class="rbar-fill" style="width:100%"></div></div><span>5.0</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">In their own words</div>
+      <h2>What Sidi Slimane is saying.</h2>
+    </div>
+  </div>
+  <div class="review-grid">
+    <div class="review-card">
+      <div class="quote-mark">"</div>
+      <p>Excellent place for breakfast. Fast service, fresh products, and a consistently warm welcome. The tea, msmen, eggs… everything is delicious. Ideal for starting the day right.</p>
+      <div class="who"><span>Google Review</span><span class="stars">★★★★★</span></div>
+    </div>
+    <div class="review-card">
+      <div class="quote-mark">"</div>
+      <p>The only place in Sidi Slimane I find better. Quality and reasonable prices — every single time.</p>
+      <div class="who"><span>Google Review</span><span class="stars">★★★★★</span></div>
+    </div>
+    <div class="review-card">
+      <div class="quote-mark">"</div>
+      <p>No wait, no fuss — just sit down and the table fills fast. A reliable corner of the city, open whenever you need it.</p>
+      <div class="who"><span>Google Review</span><span class="stars">★★★★★</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="highlights">
+      <div class="hl-item"><div class="num">I.</div><h3>No wait, ever</h3><p>Walk in any hour. No reservation needed, no standing around — your table is ready.</p></div>
+      <div class="hl-item"><div class="num">II.</div><h3>Fresh, daily</h3><p>Msmen made on the griddle, eggs cooked to order. Nothing sits, nothing is reheated.</p></div>
+      <div class="hl-item"><div class="num">III.</div><h3>Fair prices</h3><p>MAD 1–150 per person. Honest portions, honest cost — the value guests mention most.</p></div>
+      <div class="hl-item"><div class="num">IV.</div><h3>Open 24 hours</h3><p>Breakfast at dawn or tea at midnight. Café Essallam doesn't close on you.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="menu-section" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Café & Kitchen</div>
+      <h2>The menu.</h2>
+    </div>
+    <div class="menu-cols">
+      <div>
+        <div class="menu-cat-block">
+          <div class="menu-cat-title"><h3>Breakfast</h3></div>
+          <div class="menu-row"><div><div class="mname">Msmen, fresh off the griddle</div><span class="mdesc">Layered, buttery, served warm</span></div><div class="mprice">MAD 6</div></div>
+          <div class="menu-row"><div><div class="mname">Eggs, cooked to order</div><span class="mdesc">Fried, scrambled, or omelet</span></div><div class="mprice">MAD 12</div></div>
+          <div class="menu-row"><div><div class="mname">Baghrir</div><span class="mdesc">Thousand-hole pancakes, honey & butter</span></div><div class="mprice">MAD 8</div></div>
+          <div class="menu-row"><div><div class="mname">Harsha</div><span class="mdesc">Semolina griddle bread</span></div><div class="mprice">MAD 6</div></div>
+          <div class="menu-row"><div><div class="mname">Full Essallam Breakfast</div><span class="mdesc">Msmen, eggs, tea, bread, jam & cheese</span></div><div class="mprice">MAD 35</div></div>
+        </div>
+        <div class="menu-cat-block">
+          <div class="menu-cat-title"><h3>Sandwiches</h3></div>
+          <div class="menu-row"><div><div class="mname">Kefta sandwich</div><span class="mdesc">Grilled, with house sauce</span></div><div class="mprice">MAD 18</div></div>
+          <div class="menu-row"><div><div class="mname">Tuna sandwich</div><span class="mdesc">Olives, egg, fresh vegetables</span></div><div class="mprice">MAD 16</div></div>
+          <div class="menu-row"><div><div class="mname">Omelet sandwich</div><span class="mdesc">Toasted baguette</span></div><div class="mprice">MAD 14</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="menu-cat-block">
+          <div class="menu-cat-title"><h3>Tea & Coffee</h3></div>
+          <div class="menu-row"><div><div class="mname">Mint tea, poured tall</div><span class="mdesc">Fresh mint, no shortcuts</span></div><div class="mprice">MAD 6</div></div>
+          <div class="menu-row"><div><div class="mname">Café noir</div><span class="mdesc">Strong black coffee</span></div><div class="mprice">MAD 7</div></div>
+          <div class="menu-row"><div><div class="mname">Café au lait</div><span class="mdesc">Half coffee, half steamed milk</span></div><div class="mprice">MAD 9</div></div>
+          <div class="menu-row"><div><div class="mname">Cappuccino</div></div><div class="mprice">MAD 12</div></div>
+          <div class="menu-row"><div><div class="mname">Hot chocolate</div></div><div class="mprice">MAD 12</div></div>
+        </div>
+        <div class="menu-cat-block">
+          <div class="menu-cat-title"><h3>Fresh & Cold</h3></div>
+          <div class="menu-row"><div><div class="mname">Orange juice, fresh pressed</div></div><div class="mprice">MAD 12</div></div>
+          <div class="menu-row"><div><div class="mname">Avocado juice</div></div><div class="mprice">MAD 15</div></div>
+          <div class="menu-row"><div><div class="mname">Panaché</div><span class="mdesc">Mixed fruit blend</span></div><div class="mprice">MAD 15</div></div>
+          <div class="menu-row"><div><div class="mname">Soft drinks</div></div><div class="mprice">MAD 8</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="menu-note">NOTE — Prices shown are estimated starting prices in Moroccan dirham, set from guest-reported averages (MAD 1–150 per person). Please confirm current pricing in café or by phone, as the kitchen adjusts with market and season.</div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div></div><div></div><div></div><div></div><div></div>
+</div>
+
+<section class="visit" id="visit" style="padding-top:110px;">
+  <div class="wrap" style="display:contents;">
+  <div>
+    <div class="section-head" style="margin-bottom:30px;">
+      <div class="eyebrow">Find us</div>
+      <h2>Visit Café Essallam.</h2>
+    </div>
+    <span class="open-badge"><span class="dot"></span>OPEN NOW — 24 HOURS</span>
+    <div class="info-row">
+      <div class="ic">①</div>
+      <div><h4>Address</h4><p>734J+8MW, Sidi Slimane, Morocco</p></div>
+    </div>
+    <div class="info-row">
+      <div class="ic">②</div>
+      <div><h4>Phone</h4><a href="tel:+212669098548">06 69 09 85 48</a></div>
+    </div>
+    <div class="info-row">
+      <div class="ic">③</div>
+      <div><h4>Hours</h4><p>Open 24 hours, every day. No reservation required.</p></div>
+    </div>
+    <div class="info-row">
+      <div class="ic">④</div>
+      <div><h4>Price per person</h4><p>MAD 1–50 typical · up to MAD 150 for a full table</p></div>
+    </div>
+    <div class="info-row" style="border-bottom:none;">
+      <div class="ic">⑤</div>
+      <div><h4>Seating</h4><p>Indoor dining area, comfortable for groups and solo guests alike</p></div>
+    </div>
+  </div>
+  <div class="map-frame">
+    <iframe loading="lazy" src="https://www.google.com/maps?q=734J%2B8MW,+Sidi+Slimane&output=embed" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Café Essallam location map"></iframe>
+  </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div class="eyebrow">Sidi Slimane's first call for breakfast</div>
+    <h2>Fresh msmen, a hot pot of tea, and a table that's always ready.</h2>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+212669098548">06 69 09 85 48</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps?q=734J%2B8MW,+Sidi+Slimane" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px;width:100%;">
+    <div class="fbrand">Café Essallam</div>
+    <div class="fmeta">WWW.ESSALLAM.COM &nbsp;·&nbsp; SIDI SLIMANE, MOROCCO &nbsp;·&nbsp; OPEN 24H &nbsp;·&nbsp; 06 69 09 85 48</div>
+  </div>
+</footer>
+
+</body>
+</html>
